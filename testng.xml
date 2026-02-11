@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AmazonAutomationSuite" verbose="1" parallel="false">
+    <test name="CucumberTests">
+        <classes>
+            <class name="runners.HomepageRunner"/>
+            <class name="runners.SearchpageRunner"/>
+            <class name="runners.ProductRunner"/>
+            <class name="runners.SortingRunner"/>
+            <class name="runners.ProductDetailsRunner"/>
+            <class name="runners.CartRunner"/>
+        </classes>
+    </test>
+</suite>

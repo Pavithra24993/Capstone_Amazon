@@ -1,0 +1,8 @@
+pages\ProductDetailsPage.class
+pages\ProductListingPage.class
+base\DriverSetup.class
+pages\CartPage.class
+pages\HomePage.class
+pages\SearchPage.class
+pages\SortingPage.class
+utils\WaitUtils.class
